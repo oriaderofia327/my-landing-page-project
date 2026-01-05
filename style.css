@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+
+background-color: #f4f4f4;
+    color: #545454;
+font-family: Arial,Helvetica,sans-serif;
+font-size: 16px;
+font-weight: normal;
+/*same as above*/
+font: normal 16px Arial, Figtree,Plus Jarkatan, Helvetica;
+line-height: 1.6em;
+margin: 0;
+}
+ section,
+ .main-header,
+ .Action,
+ .Services,
+  #pricing {
+  padding: 2rem 2rem;
+ }
+ /* Hide checkbox */
+.menu-toggle-checkbox {
+  display: none;
+}
+
+/* Hide label (toggle) on desktop */
+.menu-toggle-label {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+  
+ 
+ 
+
+  .container{
+    display: flex;
+    max-width:1100px;
+    padding: 10 px;
+  }
+  .navbar{
+    background-color: #3474e6;
+    color: #1f2937;
+    height: 80px;
+    list-style: none;
+
+  }
+  .navbar .logo{
+    font-size: 24px;
+    font-weight: bold;
+  }
+  .navbar .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+    padding: 30px;
+    flex-wrap: wrap; /* allows items to wrap on smaller screens */
+  }
+  .navbar a{
+    color:white ;
+    font-size:18px ;
+    font-weight: bold;
+    text-decoration:none;
+  }
+  .navbar :hover{color: blue;}
+  .navbar ul{
+    display: flex;
+    list-style: none;
+     align-items: center;
+    
+
+  }
+  .navbar ul li{
+    margin: 30px;
+    
+  }
+  .main-header {
+    background-color:#0151cc ;
+    color: #fff;
+    
+    padding-bottom: 50px;
+    padding-top: 20px;
+  
+    
+  }
+
+    
+  
+  .main-header h1{
+    font-size: 2rem;
+    font-weight:bold ;
+    line-height: 1.2em;
+  }
+  .btn-primary {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color:#1f2937;
+  color: whitesmoke;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #2563eb;
+}
+
+  .Services{background:#1f2937;
+    color: #eaf2ff;
+    padding: 10px;
+  }
+  .Services h1{
+    font-weight: 500;
+  }
+   
+    .pricing {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0;
+ }
+
+ .pricing li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 15px;
+ }
+
+   .pricing li:not(:last-child) {
+  border-bottom: 1px solid #e5e7eb;
+ }
+
+ .feature-text {
+  color: #1f2937;
+ }
+
+  .pricing li.disabled .feature-text {
+  color: #9ca3af;
+  }
+
+ /* Icon container */
+  .feature-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  font-size: 13px;
+  }
+
+   /* States */
+   .feature-icon.available {
+  background-color: #dcfce7;
+  color: #16a34a;
+   }
+
+ .feature-icon.unavailable {
+  background-color: #fee2e2;
+  color: #dc2626;
+ }
+
+   
+ 
+
+    .box{flex: 1;
+    background:#0a51cc ;
+    color: #fff;
+    border-radius:  10px; 
+    margin: 20px 10px ;
+   box-shadow: 0 3px 5px rgba(0, 0, 0, 0.6);
+   padding: 15px 20px;
+  }
+  
+
+  
+  .Action{background:#0a51cc;
+    color: #fff;
+  text-align: center;
+  padding: 15px;
+  }
+  
+  footer{
+    background-color: black;
+    color: #f4f4f4;
+    padding: 2rem;
+    
+
+  }
+  .footer-links{
+    list-style: none;
+  }
+  footer .copyright{
+    text-align: center;
+  }
+  html {
+  scroll-behavior: smooth;
+  }
+  /* Responsive layout using media query */
+@media (max-width: 768px) {
+  .menu-toggle-label {
+    display: block; /* show toggle */
+  }
+  /* Show menu when checkbox is checked */
+  .menu-toggle-checkbox:checked + .menu-toggle-label + .navbar {
+    display: inline-block;
+  }
+     .navbar ul {
+    display: none; /* hide by default on mobile */
+    flex-direction: column; /* stack vertically */
+    width: 100%;
+    margin-top: ;
+     }
+    .navbar ul li {
+    border-top: 1px solid #555;
+    text-align: left;
+    padding: 0% 0;
+  }
+
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked ~ ul {
+    display: flex;
+  }
+
+    .navbar .container{
+    flex-direction: row; /* keep logo and toggle in one row */
+    align-items: center;
+  }
+
+   .pricing li{
+    flex-direction: column; /* stack items vertically on smaller screens */
+    gap: 10px; /* optional smaller spacing */
+  }
+  .container{
+    flex-direction: column;
+  }
+}
+
